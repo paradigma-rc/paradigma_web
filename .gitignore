@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.key
+*.p12
+*.pfx
+.wrangler/
+.next/
+.cache/
+coverage/
+dist/
+build/
+*.log
+.DS_Store
+Thumbs.db
