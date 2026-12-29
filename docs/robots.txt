@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://paradigma-rc.github.io/paradigma_web/sitemap.xml
