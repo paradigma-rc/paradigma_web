@@ -4,7 +4,8 @@ const config=__APP_CONFIG__;
 const lang=document.documentElement.lang==='en'?'en':'ar';
 const t=content[lang];
 const page=document.body.dataset.page;
-const path=p=>config.base+'/'+(lang==='en'?'en/':'')+(p?p+'/':'');
+const runtimeBase=config.base||((location.pathname==='/paradigma_web'||location.pathname.startsWith('/paradigma_web/'))?'/paradigma_web':'');
+const path=p=>runtimeBase+'/'+(lang==='en'?'en/':'')+(p?p+'/':'');
 const $=(sel,root=document)=>root.querySelector(sel);
 let db=null;
 if(config.url && config.key){
